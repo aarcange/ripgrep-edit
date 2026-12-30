@@ -249,7 +249,8 @@ ARG is the numeric prefix argument:
   ;; introduced gptel-version
   (unless (boundp 'gptel-version)
     (setq-local gptel--rewrite-directive
-		rg-edit-gptel-system-message)))
+		rg-edit-gptel-system-message))
+  (setq-local gptel-use-tools nil))
 
 (defun rg-edit--kill-buffer-hook ()
   "Interrupt any in-flight gptel-send request when the buffer is closed."
